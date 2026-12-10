@@ -12,7 +12,7 @@ Our lab is dedicated to studying widespread environmental microbes that are impo
 <br>
 
 <div style="text-align: center;">
-<img src="{{ site.url }}{{ site.baseurl }}/images/logopic/ResearchOverview.png" width="100%">
+<img src="{{ site.url }}{{ site.baseurl }}/images/logopic/ResearchOverview.png" width="70%">
 </div>
 
 <br/>

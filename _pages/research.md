@@ -6,18 +6,17 @@ sitemap: false
 permalink: /research/
 ---
 
-### Research
+### Research Overview
 
 Our lab is dedicated to studying widespread environmental microbes that are important for global carbon cycling, ecosystem functioning, agriculture/aquaculture, or public health. Our research focuses on eukaryotic microbes, including microalgae (photosynthetic microbes) that form the basis of food webs worldwide and giant viruses that infect diverse organisms with complex cells (eukaryotes). We employ experimental and bioinformatic approaches to understand how these microbes originated, diversified, and spread, and to unravel the genomic basis of their unique biology and interactions with their hosts, other microbes, and changing environments.
 <br>
 
-<div id="homeid" class="col-sm-6">
-<figure>
-<img src="{{ site.url }}{{ site.baseurl }}/images/logopic/ResearchOverview.png" width="70%">
-</figure>
+<div style="text-align: center;">
+<img src="{{ site.url }}{{ site.baseurl }}/images/logopic/ResearchOverview.png" width="100%">
 </div>
 
 <br/>
+
 ##Evolution and biology of microalgae
 
 

@@ -17,18 +17,19 @@ Our lab is dedicated to studying widespread environmental microbes that are impo
 </figure>
 </div>
 
+<br/>
 ##Evolution and biology of microalgae
 
 
-<br>
+<br/>
 <p style="text-align: right;">
 ##Evolution of giant viruses and their eukaryotic hosts
+</p>
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/RxVKQYaBml8?si=Yf08fofd_3UW4Xcc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-This text is aligned to the right.</p>
 
-<br>
+<br/>
 ##Microalga-microbe interactions
 
 

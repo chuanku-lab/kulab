@@ -9,8 +9,9 @@ permalink: /about
 
 ### Our Institute
 Our lab is part of the [Institute of Plant and Microbial Biology](https://ipmb.sinica.edu.tw/en) (IPMB), which has nearly 300 researchers and staff members from Taiwan and more than 15 other countries. Among the four major research areas of IPMB, we are affiliated to Plant and Environmental Microbiology (PEM) as well as Chromosome Biology and Genomics. With its four core facilities covering cell biology, microscopy, flow cytometry, genomics, transcriptomics, proteomics, metabolomics, and bioinformatics, IPMB provides state-of-the-art equipment and excellent support for carrying out the best research. We, along with other IPMB labs, encourage science communication and international exchange by organizing seminars throughout the year and providing funding for attending conferences/workshops/courses and opportunities for research stays in collaborating institutes and labs.
-[IPMB Brochure](https://ipmb.sinica.edu.tw/publications/IPMB-Brochure.pdf)
 [IPMB Profile 2026](https://ipmb.sinica.edu.tw/publications/IPMB-Profile-20261118-NRrklz.pdf)
+[IPMB Brochure](https://ipmb.sinica.edu.tw/publications/IPMB-Brochure.pdf)<br>
+
 
 <figure>
 <center><img src="{{ site.url }}{{ site.baseurl }}/images/picpic/Gallery/AS_IPMB_ABRC.jpg" width="60%"></center>

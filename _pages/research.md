@@ -12,7 +12,7 @@ Our lab is dedicated to studying widespread environmental microbes that are impo
 <br>
 
 <div style="text-align: center;">
-<img src="{{ site.url }}{{ site.baseurl }}/images/logopic/ResearchOverview.png" width="70%">
+<img src="{{ site.url }}{{ site.baseurl }}/images/logopic/ResearchOverview.v2.png" width="70%">
 </div>
 
 <br/>
@@ -24,6 +24,11 @@ Our lab is dedicated to studying widespread environmental microbes that are impo
 <h4 style="text-align: right;">
 Evolution of giant viruses and their eukaryotic hosts
 </h4>
+
+<div style="text-align: right;">
+<img src="{{ site.url }}{{ site.baseurl }}/images/pubpic/ResearchOverview.png" width="70%">
+</div>
+
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/RxVKQYaBml8?si=Yf08fofd_3UW4Xcc" title="YouTube video player" style="display: block; margin: 0 auto; border: none;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

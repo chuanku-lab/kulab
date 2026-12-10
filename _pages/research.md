@@ -26,7 +26,7 @@ Evolution of giant viruses and their eukaryotic hosts
 </h4>
 
 <div style="text-align: right;">
-<img src="{{ site.url }}{{ site.baseurl }}/images/pubpic/ResearchOverview.png" width="70%">
+<img src="{{ site.url }}{{ site.baseurl }}/images/pubpic/MolecularBiolologyEvolution2025.AShighlight.png" width="70%">
 </div>
 
 

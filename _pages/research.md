@@ -21,7 +21,7 @@ Our lab is dedicated to studying widespread environmental microbes that are impo
 
 
 <br/>
-<p style="text-align: right;">
+<p style="text-align: right; font-size: 18.72px;">
 <h3>Evolution of giant viruses and their eukaryotic hosts</h3>
 </p>
 

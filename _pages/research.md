@@ -25,7 +25,7 @@ Our lab is dedicated to studying widespread environmental microbes that are impo
 Evolution of giant viruses and their eukaryotic hosts
 </h4>
 
-<div style="text-align: right;">
+<div style="text-align: center;">
 <a href="https://sec.sinica.edu.tw/posts/191783"> <img src="{{ site.url }}{{ site.baseurl }}/images/pubpic/MolecularBiolologyEvolution2025.AShighlight.png" title="2025 Research Highlights of Academia Sinica" width="70%"> </a>
 </div>
 

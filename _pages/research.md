@@ -19,7 +19,7 @@ Our lab is dedicated to studying widespread environmental microbes that are impo
 
 <h4>Evolution and biology of microalgae</h4>
 
-
+<br/>
 <br/>
 <h4 style="text-align: right;">
 Evolution of giant viruses and their eukaryotic hosts
@@ -36,6 +36,8 @@ Evolution of giant viruses and their eukaryotic hosts
 <br/>
 <h4>Microalga-microbe interactions</h4>
 
+<br/>
+<br/>
 
 <p hidden>
 Popular science

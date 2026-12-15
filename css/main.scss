@@ -116,7 +116,7 @@ firstp {
   white-space: nowrap;            /* Forces text to stay on a single line */
   overflow: hidden;               /* Hides overflow if the screen is too narrow */
   text-overflow: ellipsis;        /* Adds "..." if text gets cut off */
-  font-size: 1.1rem;
+  // font-size: 1.1rem;
   margin-right: 16px;             /* Ensures breathing room before the image */
 }
 

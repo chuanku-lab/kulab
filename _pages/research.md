@@ -35,7 +35,7 @@ Our lab is dedicated to studying widespread environmental microbes that are impo
 </div>
 
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/RxVKQYaBml8?si=Yf08fofd_3UW4Xcc" title="YouTube video player" style="display: block; margin: 0 auto; border: none;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="700" height="400" src="https://www.youtube.com/embed/RxVKQYaBml8?si=Yf08fofd_3UW4Xcc" title="YouTube video player" style="display: block; margin: 0 auto; border: none;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 
 <br/>

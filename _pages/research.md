@@ -21,7 +21,7 @@ Our lab is dedicated to studying widespread environmental microbes that are impo
 <h3>Evolution and biology of microalgae</h3>
 
 <div style="text-align: center;">
-<a href="https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.18219"> <img src="{{ site.url }}{{ site.baseurl }}/images/pubpic/NewPhytologist2022.Figure_6C.website.png" title="Extensive discordance between nuclear and organellar genome evolution in coccolithophores" width="50%"> </a>
+<a href="https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.18219"> <img src="{{ site.url }}{{ site.baseurl }}/images/pubpic/NewPhytologist2022.Figure_6C.website.png" title="Extensive differences between nuclear and organellar genome evolution in coccolithophores" width="50%"> </a>
 </div>
 <br/>
 
@@ -29,7 +29,7 @@ Our lab is dedicated to studying widespread environmental microbes that are impo
 <h3 style="text-align: right;">Evolution of giant viruses and their eukaryotic hosts</h3>
 
 <div style="text-align: center;">
-<a href="https://sec.sinica.edu.tw/posts/191783"> <img src="{{ site.url }}{{ site.baseurl }}/images/pubpic/MolecularBiolologyEvolution2025.AShighlight.v3.png" title="2025 Research Highlights of Academia Sinica" width="70%"> </a>
+<a href="https://sec.sinica.edu.tw/posts/191783"> <img src="{{ site.url }}{{ site.baseurl }}/images/pubpic/MolecularBiolologyEvolution2025.AShighlight.v3.png" title="2025 Research Highlights of Academia Sinica" width="80%"> </a>
 </div>
 
 
@@ -39,6 +39,7 @@ Our lab is dedicated to studying widespread environmental microbes that are impo
 <br/>
 <h3>Microalga-microbe interactions</h3>
 
+<br/>
 <br/>
 <br/>
 

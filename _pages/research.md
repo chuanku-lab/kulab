@@ -18,9 +18,6 @@ Our lab is dedicated to studying widespread environmental microbes that are impo
 <br/>
 
 
-<img src="{{ site.url }}{{ site.baseurl }}/images/picpic/organisms/LGD2415_217.cropped.png" style="float: right; margin-left: 15px;">
-<h3><p>Evolution and biology of microalgae</p></h3>
-
 <h3>Evolution and biology of microalgae</h3>
 <div style="text-align: right;"><img src="{{ site.url }}{{ site.baseurl }}/images/picpic/organisms/LGD2415_217.cropped.png" title="" width="10%"></div>
 

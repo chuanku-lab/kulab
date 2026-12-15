@@ -90,38 +90,3 @@ firstp {
     margin-left: 30px;
     margin-right: 30px;
 }
-
-.row {
-  display: flex;
-  justify-content: space-between; /* Pushes text left, image right */
-  align-items: center;            /* Vertically centers them */
-  gap: 50px;                      /* Prevents text from touching the image */
-}
-
-
-
-
-
-.row-container {
-  display: flex;
-  justify-content: space-between; /* Pushes text left and image right */
-  align-items: center;            /* Vertically centers both items */
-  width: 100%;
-  border: 1px solid #ccc;         /* Optional: just to visualize the row */
-  padding: 10px;
-  box-sizing: border-box;
-}
-
-.row-text {
-  white-space: nowrap;            /* Forces text to stay on a single line */
-  overflow: hidden;               /* Hides overflow if the screen is too narrow */
-  text-overflow: ellipsis;        /* Adds "..." if text gets cut off */
-  // font-size: 1.1rem;
-  margin-right: 16px;             /* Ensures breathing room before the image */
-}
-
-.row-image {
-  flex-shrink: 0;                 /* Prevents the image from squishing */
-  width: 50px;                    /* Set your desired image width */
-  height: auto;
-}

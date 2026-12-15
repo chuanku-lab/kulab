@@ -18,23 +18,11 @@ Our lab is dedicated to studying widespread environmental microbes that are impo
 <br/>
 
 
-<div class="row-container">
-  <span class="row-text">Evolution and biology of microalgae</span>
-  <img src="{{ site.url }}{{ site.baseurl }}/images/picpic/organisms/LGD2415_217.cropped.png" width="10%" class="row-image">
-</div>
-
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 300px;">
-  <h3>Evolution and biology of microalgae</h3>
-  <img src="{{ site.url }}{{ site.baseurl }}/images/picpic/organisms/LGD2415_217.cropped.png" width="15%">
-</div>
-
-<div class="row">
-  <h3>Evolution and biology of microalgae</h3>
-  <img src="{{ site.url }}{{ site.baseurl }}/images/picpic/organisms/LGD2415_217.cropped.png" title="" width="15%">
-</div>
+<img src="{{ site.url }}{{ site.baseurl }}/images/picpic/organisms/LGD2415_217.cropped.png" style="float: right; margin-left: 15px;">
+<h3><p>Evolution and biology of microalgae</p></h3>
 
 <h3>Evolution and biology of microalgae</h3>
-<img src="{{ site.url }}{{ site.baseurl }}/images/picpic/organisms/LGD2415_217.cropped.png" title="" width="10%">
+<div style="text-align: right;"><img src="{{ site.url }}{{ site.baseurl }}/images/picpic/organisms/LGD2415_217.cropped.png" title="" width="10%"></div>
 
 <div style="text-align: center;">
 <a href="https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.18219"> <img src="{{ site.url }}{{ site.baseurl }}/images/pubpic/NewPhytologist2022.Figure_1C.png" title="Microalgae show lineage-specific ranges of seawater temperature (SST)" width="50%"> </a>

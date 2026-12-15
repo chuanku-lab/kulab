@@ -17,13 +17,16 @@ Our lab is dedicated to studying widespread environmental microbes that are impo
 
 <br/>
 
+
 <h4>Evolution and biology of microalgae</h4>
 
+<div style="text-align: center;">
+<a href="https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.18219"> <img src="{{ site.url }}{{ site.baseurl }}/images/pubpic/NewPhytologist2022.Figure_6C.website.png" title="Kao et al. 2022" width="70%"> </a>
+</div>
 <br/>
-<br/>
-<h4 style="text-align: right;">
-Evolution of giant viruses and their eukaryotic hosts
-</h4>
+
+
+<h4 style="text-align: right;">Evolution of giant viruses and their eukaryotic hosts</h4>
 
 <div style="text-align: center;">
 <a href="https://sec.sinica.edu.tw/posts/191783"> <img src="{{ site.url }}{{ site.baseurl }}/images/pubpic/MolecularBiolologyEvolution2025.AShighlight.v3.png" title="2025 Research Highlights of Academia Sinica" width="70%"> </a>

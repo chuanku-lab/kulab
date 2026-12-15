@@ -22,9 +22,9 @@ Our lab is dedicated to studying widespread environmental microbes that are impo
 
 <div style="text-align: center;">
 <a href="https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.18219"> <img src="{{ site.url }}{{ site.baseurl }}/images/pubpic/NewPhytologist2022.Figure_1C.png" title="Microalgae show lineage-specific ranges of seawater temperature" width="50%"> </a>
-</div>
 <a href="https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.18219"> <img src="{{ site.url }}{{ site.baseurl }}/images/pubpic/NewPhytologist2022.Figure_6C.website.png" title="Extensive differences between nuclear and organellar genome evolution in coccolithophores" width="50%"> </a>
 </div>
+
 <br/>
 
 
